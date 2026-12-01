@@ -73,7 +73,7 @@ restored when Muelle exits.
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [Muelle-Setup.exe](../../releases) | Run installer → launch Muelle |
+| **Windows x64** | [Muelle-Setup.7z](../../releases) | Run installer → launch Muelle |
 
 Requires Windows 10 version 1903 or later, or Windows 11; 64-bit.
 
